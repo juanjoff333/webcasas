@@ -80,6 +80,10 @@ Así evita que el banner quede tapado por el encabezado y el menú.
 }
 
 
+
+
+
+
 /* Buscador */
 
 .search-bar {
@@ -121,8 +125,16 @@ Así evita que el banner quede tapado por el encabezado y el menú.
 
 .search-bar button img {
     width: 20px;
-    display: block;
+    display: flex;
 }
+
+
+
+
+
+
+
+
 
 
 /* 3b. Botón de modo día/noche (misión 1) */
@@ -631,6 +643,13 @@ body:not(.claro) .header {
     background-color: #1e1e1e;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
 }
+
+
+
+
+
+
+
 
 /* Buscador */
 body:not(.claro) .search-bar input {

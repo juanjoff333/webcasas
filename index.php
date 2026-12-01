@@ -77,11 +77,17 @@ while ($row = $ventas_result->fetch_assoc()) {
 
         <!-- Buscador -->
         <div class="search-bar">
-            <input type="search" placeholder="Buscar casas, terrenos...">
-
+         <form method="GET" action="">
+            <input
+            type="search" name="search"
+            placeholder="Buscar por título o precio..."
+            value="<?php echo htmlspecialchars($search, ENT_QUOTES, 'UTF-8'); ?>">
+            
             <button type="button">
                 <img src="img/lupa.png" alt="Buscar">
             </button>
+
+         </form>
         </div>
      <!-- modo dia y noche -->
         <button type="button" id="btn-tema" class="boton-modo">☀️ Modo día</button>
@@ -139,71 +145,113 @@ while ($row = $ventas_result->fetch_assoc()) {
     ====================================== -->
     <main>
 
-        <section class="properties" id="propiedades">
+   <section class="properties" id="propiedades">
 
-            <div class="section-title">
-                <h2>Propiedades destacadas</h2>
-                <p>Conoce algunas de nuestras mejores opciones.</p>
-            </div>
+    <div class="section-title">
+        <h2>Propiedades destacadas</h2>
+        <p>Conoce algunas de nuestras mejores opciones.</p>
+    </div>
 
+    <div class="properties-container">
 
-            <!-- Propiedad 1 -->
-            <article class="property-card" id="casas">
+        <?php if ($result->num_rows > 0): ?>
 
-                <div class="property-image">
-                    <a href="casa1.html">
-                        <img src="img/casa1.jpg" alt="Casa moderna">
-                    </a>
-                </div>
+            <?php while ($row = $result->fetch_assoc()):
 
-                <div class="property-info">
+                $vendido = in_array(
+                    (int)$row['id'],
+                    $casas_vendidas,
+                    true
+                );
+            ?>
 
-                    <h3>Casa Moderna y Espaciosa</h3>
-                    <h3>Precio 120000 $</h3>
-                    <p>
-                        Esta hermosa casa cuenta con un diseño moderno,
-                        amplios espacios y acabados de alta calidad.
-                        Ideal para familias que buscan confort y estilo.
-                    </p>
+                <!-- Tarjeta de propiedad -->
+                <article class="property-card" id="casas">
 
-                    <a href="casa1.html" class="property-button">
-                        Ver detalles
-                    </a>
+                    <div class="property-image">
 
-                </div>
+                        <?php if ($vendido): ?>
 
-            </article>
+                            <img
+                                src="<?php echo htmlspecialchars($row['imagen']); ?>"
+                                alt="Casa vendida"
+                                class="sold-image"
+                            >
 
+                            <img
+                                src="img/vendido.png"
+                                alt="Vendido"
+                                class="sold-overlay"
+                            >
 
-            <!-- Propiedad 2 -->
-            <article class="property-card">
+                        <?php else: ?>
 
-                <div class="property-image">
-                    <a href="casa2.html">
-                        <img src="img/casa2.jpg" alt="Casa familiar">
-                    </a>
-                </div>
+                            <a href="casas.php?id=<?php echo (int)$row['id']; ?>">
 
-                <div class="property-info">
+                                <img
+                                    src="<?php echo htmlspecialchars($row['imagen']); ?>"
+                                    alt="<?php echo htmlspecialchars($row['titulo']); ?>"
+                                >
 
-                    <h3>Casa Familiar</h3>
-                    <h3>Precio 90000 $</h3>
-                    <p>
-                        Vivienda con espacios cómodos, excelente
-                        distribución y ambientes adecuados para
-                        toda la familia.
-                    </p>
+                            </a>
 
-                    <a href="casa2.html" class="property-button">
-                        Ver detalles
-                    </a>
+                        <?php endif; ?>
 
-                </div>
+                    </div>
 
-            </article>
+                    <div class="property-info">
 
-        </section>
+                        <h3>
+                            <?php echo htmlspecialchars($row['titulo']); ?>
+                        </h3>
 
+                        <h3>
+                            Precio: $ <?php echo number_format($row['precio'], 2); ?>
+                        </h3>
+
+                        <p>
+                            <?php echo htmlspecialchars($row['descripcion']); ?>
+                        </p>
+
+                        <div class="buttons">
+
+                            <?php if ($vendido): ?>
+
+                                <button class="property-button btn-disabled" disabled>
+                                    Vendido
+                                </button>
+
+                            <?php else: ?>
+
+                                <a
+                                    href="casas.php?id=<?php echo (int)$row['id']; ?>"
+                                    class="property-button"
+                                >
+                                    Ver detalles
+                                </a>
+
+                            <?php endif; ?>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            <?php endwhile; ?>
+
+        <?php else: ?>
+
+            <p>
+                No se encontraron propiedades para la búsqueda
+                "<?php echo htmlspecialchars($search); ?>"
+            </p>
+
+        <?php endif; ?>
+
+    </div>
+
+    </section>
 
         <!-- =====================================
              5. SECCIÓN SOBRE NOSOTROS
