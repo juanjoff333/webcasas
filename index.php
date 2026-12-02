@@ -77,13 +77,13 @@ while ($row = $ventas_result->fetch_assoc()) {
 
         <!-- Buscador -->
         <div class="search-bar">
-         <form method="GET" action="">
+         <form method="GET" action="#propiedades">
             <input
             type="search" name="search"
             placeholder="Buscar por título o precio..."
             value="<?php echo htmlspecialchars($search, ENT_QUOTES, 'UTF-8'); ?>">
             
-            <button type="button">
+            <button type="submit">
                 <img src="img/lupa.png" alt="Buscar">
             </button>
 
