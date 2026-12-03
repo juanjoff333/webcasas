@@ -403,6 +403,47 @@ Así evita que el banner quede tapado por el encabezado y el menú.
 }
 
 
+
+
+/* =========================================
+   SELLO DE PROPIEDAD VENDIDA
+========================================= */
+
+.property-image {
+    position: relative;
+}
+
+/* Sello VENDIDO */
+
+.sold-stamp {
+    position: absolute;
+
+    bottom: 15px;
+    right: 15px;
+
+    background-color: #e50914;
+    color: white;
+
+    padding: 10px 18px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    border-radius: 4px;
+
+    transform: rotate(-8deg);
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+
+    letter-spacing: 2px;
+}
+
+
+
+
+
+
+
 /* =========================================
    6. SECCIÓN SOBRE LA EMPRESA
 ========================================= */

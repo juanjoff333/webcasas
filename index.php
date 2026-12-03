@@ -97,7 +97,7 @@ while ($row = $ventas_result->fetch_assoc()) {
     <!-- MENÚ DE NAVEGACIÓN -->
     <nav class="navbar">
         <ul>
-            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="index.php" class="active">Inicio</a></li>
             <li><a href="#casas">Casas</a></li>
             <li><a href="#propiedades">Propiedades</a></li>
             <li><a href="#nosotros">Nosotros</a></li>
@@ -140,118 +140,115 @@ while ($row = $ventas_result->fetch_assoc()) {
     </section>
 
 
-    <!-- =====================================
-         4. SECCIÓN DE PROPIEDADES DESTACADAS
-    ====================================== -->
+
+<!-- =====================================
+     4. SECCIÓN DE PROPIEDADES DESTACADAS
+====================================== -->
+
     <main>
 
-   <section class="properties" id="propiedades">
+    <section class="properties" id="propiedades">
 
-    <div class="section-title">
-        <h2>Propiedades destacadas</h2>
-        <p>Conoce algunas de nuestras mejores opciones.</p>
-    </div>
+        <div class="section-title">
+            <h2>Propiedades destacadas</h2>
+            <p>Conoce algunas de nuestras mejores opciones.</p>
+        </div>
 
-    <div class="properties-container">
+        <div class="properties-container">
 
-        <?php if ($result->num_rows > 0): ?>
+            <?php if ($result->num_rows > 0): ?>
 
-            <?php while ($row = $result->fetch_assoc()):
+                <?php while ($row = $result->fetch_assoc()):
 
-                $vendido = in_array(
-                    (int)$row['id'],
-                    $casas_vendidas,
-                    true
-                );
-            ?>
+                    // Comprobar si la propiedad está vendida
+                    $vendido = ((int)$row['estado'] === 0);
 
-                <!-- Tarjeta de propiedad -->
-                <article class="property-card" id="casas">
+                ?>
 
-                    <div class="property-image">
+                    <!-- Tarjeta de propiedad -->
+                    <article class="property-card" id="casas">
 
-                        <?php if ($vendido): ?>
+                        <div class="property-image">
 
-                            <img
-                                src="<?php echo htmlspecialchars($row['imagen']); ?>"
-                                alt="Casa vendida"
-                                class="sold-image"
-                            >
+                            <?php if (!$vendido): ?>
 
-                            <img
-                                src="img/vendido.png"
-                                alt="Vendido"
-                                class="sold-overlay"
-                            >
+                                <a href="casas.php?id=<?php echo (int)$row['id']; ?>">
 
-                        <?php else: ?>
+                                    <img
+                                        src="<?php echo htmlspecialchars($row['imagen']); ?>"
+                                        alt="<?php echo htmlspecialchars($row['titulo']); ?>"
+                                    >
 
-                            <a href="casas.php?id=<?php echo (int)$row['id']; ?>">
-
-                                <img
-                                    src="<?php echo htmlspecialchars($row['imagen']); ?>"
-                                    alt="<?php echo htmlspecialchars($row['titulo']); ?>"
-                                >
-
-                            </a>
-
-                        <?php endif; ?>
-
-                    </div>
-
-                    <div class="property-info">
-
-                        <h3>
-                            <?php echo htmlspecialchars($row['titulo']); ?>
-                        </h3>
-
-                        <h3>
-                            Precio: $ <?php echo number_format($row['precio'], 2); ?>
-                        </h3>
-
-                        <p>
-                            <?php echo htmlspecialchars($row['descripcion']); ?>
-                        </p>
-
-                        <div class="buttons">
-
-                            <?php if ($vendido): ?>
-
-                                <button class="property-button btn-disabled" disabled>
-                                    Vendido
-                                </button>
+                                </a>
 
                             <?php else: ?>
 
-                                <a
-                                    href="casas.php?id=<?php echo (int)$row['id']; ?>"
-                                    class="property-button"
+                                <img
+                                    src="<?php echo htmlspecialchars($row['imagen']); ?>"
+                                    alt="Casa vendida"
                                 >
-                                    Ver detalles
-                                </a>
+
+                                <span class="sold-stamp">VENDIDO</span>
 
                             <?php endif; ?>
 
                         </div>
 
-                    </div>
+                        <div class="property-info">
 
-                </article>
+                            <h3>
+                                <?php echo htmlspecialchars($row['titulo']); ?>
+                            </h3>
 
-            <?php endwhile; ?>
+                            <h3>
+                                Precio: $ <?php echo number_format($row['precio'], 2); ?>
+                            </h3>
 
-        <?php else: ?>
+                            <p>
+                                <?php echo htmlspecialchars($row['descripcion']); ?>
+                            </p>
 
-            <p>
-                No se encontraron propiedades para la búsqueda
-                "<?php echo htmlspecialchars($search); ?>"
-            </p>
+                            <div class="buttons">
 
-        <?php endif; ?>
+                                <?php if ($vendido): ?>
 
-    </div>
+                                    <button class="property-button btn-disabled" disabled>
+                                        Vendido
+                                    </button>
+
+                                <?php else: ?>
+
+                                    <a
+                                        href="casas.php?id=<?php echo (int)$row['id']; ?>"
+                                        class="property-button"
+                                    >
+                                        Ver detalles
+                                    </a>
+
+                                <?php endif; ?>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                <?php endwhile; ?>
+
+            <?php else: ?>
+
+                <p>
+                    No se encontraron propiedades para la búsqueda
+                    "<?php echo htmlspecialchars($search); ?>"
+                </p>
+
+            <?php endif; ?>
+
+        </div>
 
     </section>
+
+
 
         <!-- =====================================
              5. SECCIÓN SOBRE NOSOTROS
