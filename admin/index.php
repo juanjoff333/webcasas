@@ -91,6 +91,17 @@ $vendidas = $resultado_vendidas->fetch_assoc()['total'];
                     </li>
 
                     <li class="nav-item">
+                        <a class="nav-link" href="propiedades/papelera.php">
+                            <span class="nav-link-icon">
+                                <i class="ti ti-logout"></i>
+                            </span>
+                            <span class="nav-link-title">
+                                Papelera
+                            </span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
                         <a class="nav-link" href="login.php">
                             <span class="nav-link-icon">
                                 <i class="ti ti-logout"></i>

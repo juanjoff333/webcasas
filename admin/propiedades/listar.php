@@ -78,6 +78,28 @@ $resultado = $conn->query($sql);
                         </a>
                     </li>
 
+                    <li class="nav-item">
+                        <a class="nav-link" href="papelera.php">
+                            <span class="nav-link-icon">
+                                <i class="ti ti-logout"></i>
+                            </span>
+                            <span class="nav-link-title">
+                                Papelera
+                            </span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../login.php">
+                            <span class="nav-link-icon">
+                                <i class="ti ti-logout"></i>
+                            </span>
+                            <span class="nav-link-title">
+                                Cerrar sesión
+                            </span>
+                        </a>
+                    </li>
+
                 </ul>
 
             </div>
