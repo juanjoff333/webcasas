@@ -275,7 +275,7 @@ $search = "";
 
             <?php if ($registro_exitoso): ?>
 
-                <div class="success-message">
+                <div class="success-message" id="confirmacion">
 
                     <h3>¡Gracias por contactarnos!</h3>
 
@@ -293,7 +293,7 @@ $search = "";
 
             <?php elseif ((int)$propiedad['estado'] === 1): ?>
 
-                <form method="POST" action="casas.php?id=<?php echo $id; ?>">
+                <form method="POST" action="casas.php?id=<?php echo $id; ?>#confirmacion">
 
                     <input
                         type="hidden"
