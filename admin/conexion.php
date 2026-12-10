@@ -13,7 +13,7 @@ if ($conn->connect_error) {
     die("Error de conexión: " . $conn->connect_error);
 }
 
-// Configurar UTF-8
+// Configurar la codificación UTF-8 para manejar caracteres especiales
 $conn->set_charset("utf8");
 
 ?>

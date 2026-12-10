@@ -1,25 +1,10 @@
 <?php 
-$servername = "localhost";
-$username = "root";
-$password = ""; // Cambiar si tienes una contraseña configurada
-$dbname = "casas";
 
-// Crear la conexión
-$conn = new mysqli($servername, $username, $password, $dbname);
-
-// Verificar la conexión
-if ($conn->connect_error) {
-    die("Conexión fallida: " . $conn->connect_error);
-}
-
-// Configurar la codificación UTF-8 para manejar caracteres especiales
-if (!$conn->set_charset("utf8")) {
-    die("Error configurando la codificación UTF-8: " . $conn->error);
-}
+// Incluir conexión
+require_once "admin/conexion.php";
 
 // Inicializar variables
 $search = "";
-
 
 // Manejar búsqueda
 if (isset($_GET['search'])) {
