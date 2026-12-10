@@ -41,7 +41,7 @@ while ($row = $ventas_result->fetch_assoc()) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Red Cat | Venta de Inmuebles</title>
+    <title>bibloz.com | Venta de Inmuebles</title>
 
     <!-- Hoja de estilos -->
     <link rel="stylesheet" href="css/styles.css">
@@ -56,8 +56,8 @@ while ($row = $ventas_result->fetch_assoc()) {
     <header class="header">
 
         <div class="logo">
-            <img src="img/logo.png" alt="Logo Red Cat">
-            <h1>Red Cat</h1>
+            <img src="img/logo.png" alt="Logo bibloz.com">
+            <h1>bibloz.com</h1>
         </div>
 
         <!-- Buscador -->
@@ -97,21 +97,12 @@ while ($row = $ventas_result->fetch_assoc()) {
     ====================================== -->
     <section class="hero">
 
-        <a id="image-link" href="casa1.html">
+        <a id="image-link" href="index.php">
 
             <div class="hero-overlay">
 
-                <h2 id="image-text">
-                    Encuentra tu casa ideal
-                </h2>
-
-                <p>
-                    Descubre las mejores oportunidades inmobiliarias.
-                </p>
-
-                <span class="hero-button">
-                    Ver propiedad
-                </span>
+                
+                
 
             </div>
 
@@ -135,7 +126,7 @@ while ($row = $ventas_result->fetch_assoc()) {
     <section class="properties" id="propiedades">
 
         <div class="section-title">
-            <h2>Propiedades destacadas</h2>
+            <h2>Ofertas</h2>
             <p>Conoce algunas de nuestras mejores opciones.</p>
         </div>
 
@@ -240,10 +231,10 @@ while ($row = $ventas_result->fetch_assoc()) {
         ====================================== -->
         <section class="about" id="nosotros">
 
-            <h2>Sobre Red Cat</h2>
+            <h2>Sobre bibloz.com</h2>
 
             <p>
-                En Red Cat ofrecemos un espacio para encontrar
+                En bibloz.com ofrecemos un espacio para encontrar
                 propiedades inmobiliarias, facilitando la búsqueda
                 de casas y otros inmuebles mediante información
                 organizada y accesible.
@@ -264,7 +255,7 @@ while ($row = $ventas_result->fetch_assoc()) {
             <!-- Información de la empresa -->
             <div class="footer-section">
 
-                <h3>Red Cat</h3>
+                <h3>bibloz.com</h3>
 
                 <p>
                     Tu espacio para encontrar la propiedad
@@ -307,7 +298,7 @@ while ($row = $ventas_result->fetch_assoc()) {
         <div class="footer-bottom">
 
             <p>
-                &copy; 2026 Red Cat.
+                &copy; 2026 bibloz.com
                 Todos los derechos reservados.
             </p>
 
@@ -324,12 +315,12 @@ while ($row = $ventas_result->fetch_assoc()) {
         const images = [
             {
                 src: "img/1.jpg",
-                link: "casa1.html",
+                link: "index.php",
                 text: "Casa Moderna y Espaciosa"
             },
             {
                 src: "img/2.jpg",
-                link: "casa2.html",
+                link: "index.php",
                 text: "Encuentra tu nuevo hogar"
             }
         ];
@@ -355,7 +346,7 @@ while ($row = $ventas_result->fetch_assoc()) {
 
             imageText.textContent = images[currentIndex].text;
 
-        }, 5000);
+        }, 9000);
 
     </script>
 
