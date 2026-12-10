@@ -177,7 +177,7 @@ while ($row = $ventas_result->fetch_assoc()) {
                             </h3>
 
                             <h3>
-                                Precio: $ <?php echo number_format($row['precio'], 2); ?>
+                                Precio: Bs <?php echo number_format($row['precio'], 0, '.', ''); ?>
                             </h3>
 
                             <p>
@@ -271,7 +271,7 @@ while ($row = $ventas_result->fetch_assoc()) {
                 <h3>Enlaces rápidos</h3>
 
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.php">Inicio</a></li>
                     <li><a href="#casas">Casas</a></li>
                     <li><a href="#propiedades">Propiedades</a></li>
                     <li><a href="#nosotros">Nosotros</a></li>
@@ -286,8 +286,7 @@ while ($row = $ventas_result->fetch_assoc()) {
                 <h3>Contacto</h3>
 
                 <p>Correo: contacto@redcat.com</p>
-                <p>Teléfono: +591 00000000</p>
-                <p>Ubicación: Bolivia</p>
+                
 
             </div>
 
