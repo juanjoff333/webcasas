@@ -116,7 +116,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Registrar propiedad | Red Cat</title>
+    <title>Registrar propiedad | bibloz.com</title>
 
     <!-- Estilos de Tabler -->
     <link rel="stylesheet"
@@ -135,7 +135,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             <h1 class="navbar-brand navbar-brand-autodark">
                 <a href="../index.php" style="color:white; text-decoration:none;">
-                    RED CAT
+                    BIBLOZ
                 </a>
             </h1>
 
@@ -172,6 +172,29 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                             </span>
                             <span class="nav-link-title">
                                 Clientes
+                            </span>
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="papelera.php">
+                            <span class="nav-link-icon">
+                                <i class="ti ti-logout"></i>
+                            </span>
+                            <span class="nav-link-title">
+                                Papelera
+                            </span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../cerrar_sesion.php">
+                            <span class="nav-link-icon">
+                                <i class="ti ti-logout"></i>
+                            </span>
+                            <span class="nav-link-title">
+                                Cerrar sesión
                             </span>
                         </a>
                     </li>
@@ -255,7 +278,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                     <div class="mb-3">
 
                                         <label class="form-label">
-                                            Precio ($)
+                                            Precio (Bs)
                                         </label>
 
                                         <input
@@ -367,7 +390,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <div class="container-xl">
 
                 <div class="text-center text-secondary">
-                    Red Cat © 2026 - Panel administrativo
+                    bibloz.com © 2026 - Panel administrativo
                 </div>
 
             </div>

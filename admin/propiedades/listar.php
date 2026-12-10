@@ -18,7 +18,7 @@ $resultado = $conn->query($sql);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Propiedades | Red Cat</title>
+    <title>Propiedades | bibloz.com</title>
 
     <!-- Estilos de Tabler -->
     <link rel="stylesheet"
@@ -37,7 +37,7 @@ $resultado = $conn->query($sql);
 
             <h1 class="navbar-brand navbar-brand-autodark">
                 <a href="../index.php" style="color:white; text-decoration:none;">
-                    RED CAT
+                    BIBLOZ
                 </a>
             </h1>
 
@@ -213,7 +213,7 @@ $resultado = $conn->query($sql);
 
                                             <!-- Precio -->
                                             <td>
-                                                $ <?php echo number_format((float)$row['precio'], 2); ?>
+                                                Bs <?php echo number_format((float)$row['precio'], 0, '.', ''); ?>
                                             </td>
 
                                             <!-- Estado -->
@@ -289,7 +289,7 @@ $resultado = $conn->query($sql);
             <div class="container-xl">
 
                 <div class="text-center text-secondary">
-                    Red Cat © 2026 - Panel administrativo
+                    bibloz.com © 2026 - Panel administrativo
                 </div>
 
             </div>

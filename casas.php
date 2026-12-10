@@ -42,7 +42,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     } elseif (strlen($nombre) < 3 || strlen($nombre) > 100) {
 
-        $mensaje = "El nombre debe tener entre 3 y 100 caracteres.";
+        $mensaje = "El nombre debe tener entre 3 y 30 caracteres.";
 
     } elseif (!preg_match('/^[0-9+\-\s()]{7,20}$/', $telefono)) {
 
@@ -78,7 +78,7 @@ $search = "";
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Red Cat | Detalles de la propiedad</title>
+    <title>bibloz.com | Detalles de la propiedad</title>
 
     <!-- Estilos de la página principal -->
     <link rel="stylesheet" href="css/styles.css">
@@ -98,8 +98,8 @@ $search = "";
     <header class="header">
 
         <div class="logo">
-            <img src="img/logo.png" alt="Logo Red Cat">
-            <h1>Red Cat</h1>
+            <img src="img/logo.png" alt="Logo bibloz.com">
+            <h1>bibloz.com</h1>
         </div>
 
         <div class="search-bar">
@@ -173,7 +173,7 @@ $search = "";
                 </h2>
 
                 <h3>
-                    Precio: $ <?php echo number_format($propiedad['precio'], 2); ?>
+                    Precio: Bs <?php echo number_format($propiedad['precio'], 0, '.', ''); ?>
                 </h3>
 
                 <p>
@@ -355,15 +355,15 @@ $search = "";
 
 
     <!-- =====================================
-         SOBRE RED CAT
+         SOBRE bibloz.com
     ====================================== -->
 
     <section class="about" id="nosotros">
 
-        <h2>Sobre Red Cat</h2>
+        <h2>Sobre bibloz.com</h2>
 
         <p>
-            En Red Cat ofrecemos un espacio para encontrar
+            En bibloz.com ofrecemos un espacio para encontrar
             propiedades inmobiliarias, facilitando la búsqueda
             de casas y otros inmuebles mediante información
             organizada y accesible.
@@ -384,7 +384,7 @@ $search = "";
 
         <div class="footer-section">
 
-            <h3>Red Cat</h3>
+            <h3>bibloz.com</h3>
 
             <p>
                 Tu espacio para encontrar la propiedad
@@ -413,8 +413,7 @@ $search = "";
             <h3>Contacto</h3>
 
             <p>Correo: contacto@redcat.com</p>
-            <p>Teléfono: +591 00000000</p>
-            <p>Ubicación: Bolivia</p>
+            
 
         </div>
 
@@ -423,7 +422,7 @@ $search = "";
     <div class="footer-bottom">
 
         <p>
-            &copy; 2026 Red Cat.
+            &copy; 2026 bibloz.com.
             Todos los derechos reservados.
         </p>
 

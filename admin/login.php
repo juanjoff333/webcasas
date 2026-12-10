@@ -65,7 +65,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Iniciar sesión | Red Cat</title>
+    <title>Iniciar sesión | bibloz.com</title>
 
     <link rel="stylesheet" href="../css/login.css">
 </head>
@@ -75,7 +75,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <div class="login-container">
 
         <div class="login-logo">
-            <h1>RED <span>CAT</span></h1>
+            <h1>BLI <span>BLOZ</span></h1>
             <p>Panel administrativo</p>
         </div>
 
@@ -129,7 +129,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         </div>
 
         <div class="login-footer">
-            © <?php echo date("Y"); ?> Red Cat
+            © <?php echo date("Y"); ?> bibloz.com
         </div>
 
     </div>

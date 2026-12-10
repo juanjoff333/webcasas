@@ -50,7 +50,7 @@ $vendidas = $resultado_vendidas->fetch_assoc()['total'];
             <!-- Nombre del sistema -->
             <h1 class="navbar-brand navbar-brand-autodark">
                 <a href="index.php" style="text-decoration: none; color: white;">
-                    RED CAT
+                    BIBLOZ
                 </a>
             </h1>
 
@@ -308,7 +308,7 @@ $vendidas = $resultado_vendidas->fetch_assoc()['total'];
             <div class="container-xl">
 
                 <div class="text-center text-secondary">
-                    Red Cat © 2026 - Panel administrativo
+                    bibloz.com © 2026 - Panel administrativo
                 </div>
 
             </div>
