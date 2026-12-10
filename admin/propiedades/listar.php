@@ -1,6 +1,6 @@
 
 <?php
-
+require_once __DIR__ . "/../auth.php";
 // Conectar con la base de datos
 require_once "../conexion.php";
 
@@ -90,7 +90,7 @@ $resultado = $conn->query($sql);
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="../login.php">
+                        <a class="nav-link" href="../cerrar_sesion.php">
                             <span class="nav-link-icon">
                                 <i class="ti ti-logout"></i>
                             </span>

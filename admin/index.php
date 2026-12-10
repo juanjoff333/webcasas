@@ -1,4 +1,6 @@
 <?php
+// Requiere autenticacion
+require_once "auth.php";
 
 // Incluir conexión
 require_once "conexion.php";
@@ -102,7 +104,7 @@ $vendidas = $resultado_vendidas->fetch_assoc()['total'];
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="login.php">
+                        <a class="nav-link" href="cerrar_sesion.php">
                             <span class="nav-link-icon">
                                 <i class="ti ti-logout"></i>
                             </span>

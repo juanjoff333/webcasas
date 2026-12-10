@@ -1,6 +1,6 @@
 
 <?php
-
+require_once __DIR__ . "/../auth.php";
 // Conectar con la base de datos
 require_once "../conexion.php";
 
