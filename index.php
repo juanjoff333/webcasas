@@ -83,8 +83,7 @@ while ($row = $ventas_result->fetch_assoc()) {
     <nav class="navbar">
         <ul>
             <li><a href="index.php" class="active">Inicio</a></li>
-            <li><a href="#casas">Casas</a></li>
-            <li><a href="#propiedades">Propiedades</a></li>
+            <li><a href="#propiedades">Productos</a></li>
             <li><a href="#nosotros">Nosotros</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
@@ -234,10 +233,8 @@ while ($row = $ventas_result->fetch_assoc()) {
             <h2>Sobre bibloz.com</h2>
 
             <p>
-                En bibloz.com ofrecemos un espacio para encontrar
-                propiedades inmobiliarias, facilitando la búsqueda
-                de casas y otros inmuebles mediante información
-                organizada y accesible.
+                En bibloz.com ofrecemos bastantes productos,
+                compra el que te interese.
             </p>
 
         </section>
@@ -258,7 +255,7 @@ while ($row = $ventas_result->fetch_assoc()) {
                 <h3>bibloz.com</h3>
 
                 <p>
-                    Tu espacio para encontrar la propiedad
+                    Tu espacio para encontrar los productos
                     que estás buscando.
                 </p>
 
@@ -272,8 +269,7 @@ while ($row = $ventas_result->fetch_assoc()) {
 
                 <ul>
                     <li><a href="index.php">Inicio</a></li>
-                    <li><a href="#casas">Casas</a></li>
-                    <li><a href="#propiedades">Propiedades</a></li>
+                    <li><a href="#propiedades">Productos</a></li>
                     <li><a href="#nosotros">Nosotros</a></li>
                 </ul>
 

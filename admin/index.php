@@ -30,7 +30,7 @@ $vendidas = $resultado_vendidas->fetch_assoc()['total'];
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Panel administrativo | Red Cat</title>
+    <title>Panel administrativo | bibloz.com</title>
 
     <!-- Estilos de Tabler -->
     <link rel="stylesheet"

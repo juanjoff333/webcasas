@@ -127,8 +127,7 @@ $search = "";
     <nav class="navbar">
         <ul>
             <li><a href="index.php">Inicio</a></li>
-            <li><a href="index.php#casas">Casas</a></li>
-            <li><a href="index.php#propiedades">Propiedades</a></li>
+            <li><a href="index.php#propiedades">Productos</a></li>
             <li><a href="index.php#nosotros">Nosotros</a></li>
             <li><a href="index.php#contacto">Contacto</a></li>
         </ul>
@@ -146,8 +145,8 @@ $search = "";
     <section class="details-container">
 
         <div class="details-title">
-            <h2>Detalles de la propiedad</h2>
-            <p>Conoce más información sobre este inmueble.</p>
+            <h2>Detalles del producto</h2>
+           
         </div>
 
         <div class="details-card">
@@ -183,13 +182,13 @@ $search = "";
                 <?php if ((int)$propiedad['estado'] === 1): ?>
 
                     <span class="available-label">
-                        Propiedad disponible
+                        Producto disponible
                     </span>
 
                 <?php else: ?>
 
                     <span class="sold-label">
-                        Propiedad vendida
+                        Producto vendido
                     </span>
 
                 <?php endif; ?>
@@ -205,48 +204,38 @@ $search = "";
 
         <div class="instructions-box">
 
-            <h2>¿Cómo solicitar información sobre esta propiedad?</h2>
+            <h2>¿Cómo solicitar información sobre el producto?</h2>
 
             <div class="instruction-item">
                 <span>1</span>
                 <p>
-                    <strong>Conozca la propiedad:</strong>
-                    Revise las fotografías, el precio y las características
-                    del inmueble para conocer sus principales detalles.
+                    <strong></strong>
+                    Para realizar la compra del producto: Complete el
+                    registro con su nombre y número de celular.
                 </p>
             </div>
 
             <div class="instruction-item">
                 <span>2</span>
                 <p>
-                    <strong>Proporcione sus datos:</strong>
-                    Complete el formulario con su nombre y número de celular
-                    para que nuestro equipo pueda comunicarse con usted.
+                    <strong></strong>
+                    Presione el boton Comprar.
                 </p>
             </div>
 
             <div class="instruction-item">
                 <span>3</span>
                 <p>
-                    <strong>Envíe su solicitud:</strong>
-                    Presione el botón "Enviar solicitud" para registrar
-                    sus datos junto con la propiedad de su interés.
+                    <strong></strong>
+                    El pago se realiza en el momento de la entrega
+                    (previa verificación y conformidad del producto que adquiere).
                 </p>
             </div>
 
-            <div class="instruction-item">
-                <span>4</span>
-                <p>
-                    <strong>Reciba nuestra atención:</strong>
-                    Nuestro equipo se pondrá en contacto con usted para
-                    brindarle información adicional y coordinar una posible
-                    visita al inmueble.
-                </p>
-            </div>
+            
 
             <p class="instructions-note">
-                El envío de esta solicitud no representa una reserva
-                ni un compromiso de compra.
+                Efectivo, depósito bancario o QR.
             </p>
 
         </div>
@@ -282,7 +271,7 @@ $search = "";
                     <p>
                         Sus datos fueron registrados correctamente.
                         Nuestro equipo se comunicará con usted para
-                        brindarle información sobre esta propiedad.
+                        brindarle información sobre este producto.
                     </p>
 
                     <a href="index.php#propiedades" class="details-button">
@@ -335,7 +324,7 @@ $search = "";
                     </div>
 
                     <button type="submit" class="details-button">
-                        Enviar solicitud
+                        Comprar
                     </button>
 
                 </form>
@@ -343,7 +332,7 @@ $search = "";
             <?php else: ?>
 
                 <div class="form-message error-message">
-                    Esta propiedad ya fue vendida y no está disponible
+                    Este producto ya fue vendido y no está disponible
                     para nuevas solicitudes.
                 </div>
 
@@ -363,10 +352,8 @@ $search = "";
         <h2>Sobre bibloz.com</h2>
 
         <p>
-            En bibloz.com ofrecemos un espacio para encontrar
-            propiedades inmobiliarias, facilitando la búsqueda
-            de casas y otros inmuebles mediante información
-            organizada y accesible.
+            En bibloz.com ofrecemos bastantes productos,
+            compra el que te interese.
         </p>
 
     </section>
@@ -387,7 +374,7 @@ $search = "";
             <h3>bibloz.com</h3>
 
             <p>
-                Tu espacio para encontrar la propiedad
+                Tu espacio para encontrar los productos
                 que estás buscando.
             </p>
 
@@ -400,8 +387,7 @@ $search = "";
 
             <ul>
                 <li><a href="index.php">Inicio</a></li>
-                <li><a href="index.php#casas">Casas</a></li>
-                <li><a href="index.php#propiedades">Propiedades</a></li>
+                <li><a href="index.php#propiedades">Productos</a></li>
                 <li><a href="index.php#nosotros">Nosotros</a></li>
             </ul>
 
