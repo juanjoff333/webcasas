@@ -247,11 +247,9 @@ $search = "";
 
         <div class="contact-form-container">
 
-            <h2>Solicitar información</h2>
+            <h2>Comprar el producto</h2>
 
-            <p>
-                Déjenos sus datos y nos comunicaremos con usted.
-            </p>
+            
 
             <?php if ($mensaje !== ""): ?>
 
@@ -352,8 +350,9 @@ $search = "";
         <h2>Sobre bibloz.com</h2>
 
         <p>
-            En bibloz.com ofrecemos bastantes productos,
-            compra el que te interese.
+            bibloz.com es un lugar donde puedes encontrar lo
+            que buscas, ofrecemos (bastantes) productos, compra el
+            que tu quieras.
         </p>
 
     </section>

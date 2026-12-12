@@ -233,8 +233,10 @@ while ($row = $ventas_result->fetch_assoc()) {
             <h2>Sobre bibloz.com</h2>
 
             <p>
-                En bibloz.com ofrecemos bastantes productos,
-                compra el que te interese.
+                bibloz.com es un lugar donde puedes encontrar lo
+                que buscas, ofrecemos (bastantes) productos, compra el
+                que tu quieras.
+
             </p>
 
         </section>
