@@ -235,7 +235,7 @@ while ($row = $ventas_result->fetch_assoc()) {
             <p>
                 bibloz.com es un lugar donde puedes encontrar lo
                 que buscas, ofrecemos (bastantes) productos, compra el
-                que tu quieras.
+                que tú quieras.
 
             </p>
 
