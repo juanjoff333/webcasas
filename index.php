@@ -235,7 +235,7 @@ while ($row = $ventas_result->fetch_assoc()) {
             <p>
                 bibloz.com es un lugar donde puedes encontrar lo
                 que buscas, ofrecemos (bastantes) productos, compra el
-                que tú quieras.
+                que tu quieras.
 
             </p>
 
@@ -283,7 +283,7 @@ while ($row = $ventas_result->fetch_assoc()) {
 
                 <h3>Contacto</h3>
 
-                <p>Correo: contacto@redcat.com</p>
+                <p>Correo: biblozmail@gmail.com</p>
                 
 
             </div>

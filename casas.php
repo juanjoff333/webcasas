@@ -397,7 +397,7 @@ $search = "";
 
             <h3>Contacto</h3>
 
-            <p>Correo: contacto@redcat.com</p>
+            <p>Correo: biblozmail@gmail.com</p>
             
 
         </div>
