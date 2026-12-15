@@ -89,6 +89,19 @@ $resultado = $conn->query($sql);
                         </a>
                     </li>
 
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../carrusel/listar.php">
+                            <span class="nav-link-icon">
+                                <i class="ti ti-photo"></i>
+                            </span>
+                            <span class="nav-link-title">
+                                Carrusel
+                            </span>
+                        </a>
+                    </li>
+
+
                     <li class="nav-item">
                         <a class="nav-link" href="../cerrar_sesion.php">
                             <span class="nav-link-icon">

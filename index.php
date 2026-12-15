@@ -29,6 +29,22 @@ while ($row = $ventas_result->fetch_assoc()) {
 }
 
 
+// Obtener las imágenes visibles del carrusel
+$sqlCarrusel = "SELECT imagen, texto, enlace
+                FROM carrusel
+                WHERE estado = 1
+                ORDER BY posicion ASC, id ASC";
+
+$resultadoCarrusel = $conn->query($sqlCarrusel);
+
+$imagenes = [];
+
+if ($resultadoCarrusel) {
+    while ($fila = $resultadoCarrusel->fetch_assoc()) {
+        $imagenes[] = $fila;
+    }
+}
+
 
 ?>
 
@@ -97,25 +113,43 @@ while ($row = $ventas_result->fetch_assoc()) {
     <!-- =====================================
          3. BANNER PRINCIPAL / CARRUSEL
     ====================================== -->
-    <section class="hero">
 
-        <a id="image-link" href="index.php">
+<section class="hero">
+
+    <?php if (count($imagenes) > 0): ?>
+
+        <a id="image-link"
+           href="<?php echo htmlspecialchars($imagenes[0]['enlace']); ?>">
 
             <div class="hero-overlay">
-
-                
-                
-
+                <h2 id="image-text">
+                    <?php echo htmlspecialchars($imagenes[0]['texto']); ?>
+                </h2>
             </div>
 
-            <img id="image1" src="img/1.jpg" alt="Casa moderna">
+            <img
+                id="image1"
+                src="<?php echo htmlspecialchars($imagenes[0]['imagen']); ?>"
+                alt="<?php echo htmlspecialchars($imagenes[0]['texto']); ?>">
 
-            <img id="image2" src="img/2.jpg"
-                 class="hidden" alt="Casa en venta">
+            <img
+                id="image2"
+                src=""
+                class="hidden"
+                alt="Imagen del carrusel">
 
         </a>
 
-    </section>
+    <?php else: ?>
+
+        <div class="hero-overlay">
+            <h2>No hay imágenes disponibles</h2>
+        </div>
+
+    <?php endif; ?>
+
+</section>
+
 
 
 
@@ -312,41 +346,60 @@ while ($row = $ventas_result->fetch_assoc()) {
     ====================================== -->
     <script>
 
-        const images = [
-            {
-                src: "img/1.jpg",
-                link: "index.php",
-                text: "Casa Moderna y Espaciosa"
-            },
-            {
-                src: "img/2.jpg",
-                link: "index.php",
-                text: "Encuentra tu nuevo hogar"
-            }
-        ];
 
-        let currentIndex = 0;
+        const images = <?php echo json_encode(
+            $imagenes,
+            JSON_UNESCAPED_UNICODE |
+            JSON_UNESCAPED_SLASHES |
+            JSON_HEX_TAG |
+            JSON_HEX_APOS |
+            JSON_HEX_AMP |
+            JSON_HEX_QUOT
+        ); ?>;
 
-        const image1 = document.getElementById("image1");
-        const image2 = document.getElementById("image2");
+        if (images.length > 1) {
 
-        const imageLink = document.getElementById("image-link");
-        const imageText = document.getElementById("image-text");
+            let currentIndex = 0;
+            let showingFirst = true;
 
-        const imageElements = [image1, image2];
+            const image1 = document.getElementById("image1");
+            const image2 = document.getElementById("image2");
+            const imageLink = document.getElementById("image-link");
+            const imageText = document.getElementById("image-text");
 
-        setInterval(() => {
+            setInterval(() => {
 
-            currentIndex = (currentIndex + 1) % images.length;
+                currentIndex = (currentIndex + 1) % images.length;
 
-            imageElements[0].classList.toggle("hidden");
-            imageElements[1].classList.toggle("hidden");
+                const siguiente = images[currentIndex];
 
-            imageLink.href = images[currentIndex].link;
+                if (showingFirst) {
 
-            imageText.textContent = images[currentIndex].text;
+                    image2.src = siguiente.imagen;
+                    image2.alt = siguiente.texto;
 
-        }, 9000);
+                    image2.classList.remove("hidden");
+                    image1.classList.add("hidden");
+
+                } else {
+
+                    image1.src = siguiente.imagen;
+                    image1.alt = siguiente.texto;
+
+                    image1.classList.remove("hidden");
+                    image2.classList.add("hidden");
+
+                }
+
+                imageLink.href = siguiente.enlace;
+                imageText.textContent = siguiente.texto;
+
+                showingFirst = !showingFirst;
+
+            }, 9000);
+
+        }
+
 
     </script>
 
