@@ -78,7 +78,10 @@ $search = "";
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>bibloz.com | Detalles de la propiedad</title>
+    <title>bibloz.com | Detalles del Producto</title>
+
+    <!-- Icono de la pestaña -->
+    <link rel="icon" type="image/png" href="img/logo.png">
 
     <!-- Estilos de la página principal -->
     <link rel="stylesheet" href="css/styles.css">

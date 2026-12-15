@@ -41,7 +41,10 @@ while ($row = $ventas_result->fetch_assoc()) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>bibloz.com | Venta de Inmuebles</title>
+    <title>bibloz.com | Venta de Productos</title>
+
+    <!-- Icono de la pestaña -->
+    <link rel="icon" type="image/png" href="img/logo.png">
 
     <!-- Hoja de estilos -->
     <link rel="stylesheet" href="css/styles.css">
